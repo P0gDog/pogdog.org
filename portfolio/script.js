@@ -26,7 +26,7 @@
           "pgp-key.txt":{ type:"file", fetchPath:"pgp-key.txt" },
           "projects.txt":{ type:"file", content:
             "Most of my stuff is private. You can find some stuff on my GitHub in the contact file.\n" +
-            "I've been making webports as of late. They're all on my GitHub."
+            "I've been making webports as of late. They're all on this site. Some of the smaller ones are on my GitHub."
           },
           ".secret":{ type:"file", content:
             "you found a secret! sadly there isn't really anthing here\n(nice work with -a though)"
