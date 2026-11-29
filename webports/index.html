@@ -3,19 +3,96 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Webports</title>
+<title>webports</title>
+<meta name="description" content="Play browser webports of Dumbfire (demo) by Titan132 and Gunk by Rye. Free, no download, runs right in your web browser.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://pogdog.org/webports/">
+<meta name="theme-color" content="#0b0b10">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="pogdog.org">
+<meta property="og:title" content="Webports: Play Dumbfire and Gunk in Your Browser">
+<meta property="og:description" content="Play browser webports of Dumbfire (demo) by Titan132 and Gunk by Rye. Free, no download.">
+<meta property="og:url" content="https://pogdog.org/webports/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Webports: Play Dumbfire and Gunk in Your Browser">
+<meta name="twitter:description" content="Play browser webports of Dumbfire (demo) by Titan132 and Gunk by Rye. Free, no download.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23101018'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%2391f9c4' font-family='monospace'>&gt;_</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Webports",
+  "url": "https://pogdog.org/webports/",
+  "description": "Browser webports of Dumbfire (demo) by Titan132 and Gunk by Rye.",
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "VideoGame",
+          "name": "Dumbfire (Demo) Webport",
+          "url": "https://p0gdog.github.io/DumbfireWebport/",
+          "author": { "@type": "Person", "name": "Titan132" },
+          "playMode": "SinglePlayer",
+          "gamePlatform": "Web browser"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "VideoGame",
+          "name": "Gunk Webport",
+          "url": "https://p0gdog.github.io/GunkWebport/",
+          "author": { "@type": "Person", "name": "Rye" },
+          "gamePlatform": "Web browser"
+        }
+      }
+    ]
+  }
+}
+</script>
 <style>
+  :root{ --bg:#0b0b10; --border:#2a2a38; --text:#d9dbe3; --dim:#6f7383; --accent:#a48cf2; }
+  *{ box-sizing:border-box; }
   html,body{ height:100%; margin:0; }
   body{
-    background:#0b0b10; color:#d9dbe3;
+    background:var(--bg); color:var(--text);
     font-family:"Cascadia Code","Fira Code","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
-    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px; padding:16px;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    gap:28px; padding:16px; text-align:center;
   }
-  a{ color:#a48cf2; }
+  h1{ margin:0; font-size:2rem; color:var(--accent); font-weight:600; }
+  p{ margin:0; color:var(--dim); max-width:36rem; }
+  ul{ list-style:none; margin:0; padding:0; display:flex; gap:16px; flex-wrap:wrap; justify-content:center; }
+  ul a{
+    display:inline-block; min-width:160px; padding:14px 24px; text-align:center;
+    color:var(--text); text-decoration:none; font-size:1.1rem;
+    border:1px solid var(--border); border-radius:8px;
+    transition:border-color .15s, color .15s;
+  }
+  ul a:hover, ul a:focus-visible{ border-color:var(--accent); color:var(--accent); outline:none; }
+  .back{ color:var(--dim); text-decoration:none; }
+  .back:hover, .back:focus-visible{ color:var(--accent); }
 </style>
 </head>
 <body>
-  <p>Webports coming soon ;)</p>
-  <a href="/">&larr; back</a>
+  <header>
+    <h1>webports</h1>
+  </header>
+  <main>
+    <p>Browser webports of the Dumbfire demo by Titan132 and Gunk by Rye.</p>
+    <nav aria-label="Webports">
+      <ul style="margin-top:28px">
+        <li><a href="https://p0gdog.github.io/DumbfireWebport/" title="Play the Dumbfire demo webport">Dumbfire</a></li>
+        <li><a href="https://p0gdog.github.io/GunkWebport/" title="Play the Gunk webport">Gunk</a></li>
+      </ul>
+    </nav>
+  </main>
+  <footer>
+    <a class="back" href="/">&larr; back to pogdog.org</a>
+  </footer>
 </body>
 </html>
